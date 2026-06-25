@@ -46,7 +46,7 @@ const galleryData = [
     },
     {
         id: 8,
-        src: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=1000&h=750&fit=crop&q=85',
         title: 'Desert Dreams',
         category: 'nature'
     },
@@ -161,7 +161,7 @@ const galleryData = [
     },
     {
         id: 27,
-        src: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1507136566006-cfc505b114fc?w=1000&h=750&fit=crop&q=85',
         title: 'Modern Sedan',
         category: 'cars'
     },
@@ -173,7 +173,7 @@ const galleryData = [
     },
     {
         id: 29,
-        src: 'https://images.unsplash.com/photo-1542362567-b07e54358753?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1000&h=750&fit=crop&q=85',
         title: 'Street Legend',
         category: 'cars'
     },
@@ -246,7 +246,7 @@ const galleryData = [
     },
     {
         id: 41,
-        src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000&h=750&fit=crop&q=85',
         title: 'Data Science',
         category: 'technology'
     },
@@ -282,13 +282,13 @@ const galleryData = [
     },
     {
         id: 47,
-        src: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1597733336794-12d05021d510?w=1000&h=750&fit=crop&q=85',
         title: 'Hacker Screen',
         category: 'technology'
     },
     {
         id: 48,
-        src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000&h=750&fit=crop&q=85',
+        src: 'https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1000&h=750&fit=crop&q=85',
         title: 'Team Coding',
         category: 'technology'
     },
